@@ -1,0 +1,4 @@
+.godot/
+*.import
+build/LostFrontier-source.zip
+.DS_Store
